@@ -1,0 +1,6 @@
+===== Tutorial in using STM32F103xx Boards in hard Real-Time Control =====
+
+The purpose of the tutorial is to show how to create small scale applications that operate within the confines of a stringent deadline. An application may be considered to have failed if it does not complete its function within the allotted time span. For control purposes, the target latency is under one millisecond.  This is achieved by using only C language instead of C++.
+
+
+The other main principle in the tutorial is to keep things simple.  That means that ASM language is not used and [[wp>Real-time_operating_system|RTOS]] is not used.  For performance reasons, a timer wheel (without preemption) is used instead of a single master loop.
