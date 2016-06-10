@@ -7,3 +7,26 @@ The software libraries developed in this repository can be used with any STM32F1
 ## Product Codes
 
 ![Product Name Structure](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/STM32F103NameStructure.png)
+
+### Medium Density MCU chips
+
+* STM32F103T8
+* STM32F103TB
+* STM32F103C8
+* STM32F103CB
+* STM32F103R8
+* STM32F103RB
+* STM32F103V8
+* STM32F103VB
+
+### High Density MCU chips
+
+* STM32F103RC
+* STM32F103RD
+* STM32F103RE
+* STM32F103VC
+* STM32F103VD
+* STM32F103VE
+* STM32F103ZC
+* STM32F103ZD
+* STM32F103ZE
