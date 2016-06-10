@@ -11,7 +11,7 @@ The software libraries developed in this repository can be used with any STM32F1
 ### Medium Density MCU chips
 
 * STM32F103T8
-* STM32F103TB
+* [STM32F103TB](https://github.com/OliviliK/STM32F103/wiki/F103TB)
 * STM32F103C8
 * STM32F103CB
 * STM32F103R8
