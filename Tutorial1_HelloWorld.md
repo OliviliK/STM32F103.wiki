@@ -43,12 +43,32 @@ Select the STM32F10x Device Series.
 From the pull-down list select STM32F103CB processor as used in Blue Pill. 
 
 ![Select STM32F103C8](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/7-Select STM32F103C8.png)
+
+The HelloWorld project uses printf call that prints to a pane in EmBitz IDE through ST-LINK connection.  This feature is known as **Semihosting**.  It works only for Debug configuration.  For other confugurations, the print functionality is available through USB or UART connection for applications such as KiTTY, Processing, and Python. By default, this feature is unselected.
+
+By default, the STMicroelectronics **Standard Peripheral Library** is selected.  This is proper for the HelloWorld project. In the subsequent tutorial steps, the SPL is not used in the default way.
+
 ![Enable Semihosting](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/8-Enable Semihosting.png)
+
+The **Serial Wire Debug** is selected as the default ST-LINK interface.  Use all the default settings.
+
 ![Use Default Debugger Interface](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/9-Default Debugger Interface.png)
+
+Accept the debugger settings.
+
 ![Accept Interface Options](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/10-Debugger%20Interface%20Options.png)
 
 ## Review Involved files
 These steps are not required.  They are shown to demonstrate what is involved in EmBitz development for STM32F103.
+
+By default, the files used in the project are shown in the project tree organized by file types
+
+  * Sources for all C-files
+  * Header for all H-files
+  * ASM for all S-files used in the initialization routines written in Assembly language
+  * Others for all other files, such as
+    * Text files (txt)
+    * Loader files (ld)
 
 ![Workspace Overview](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/11-Workspace.png)
 
