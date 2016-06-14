@@ -28,25 +28,38 @@ The default environment for STM32F103 includes the STM Standard Peripheral Libra
 ## Review Involved files
 These steps are not required.  They are shown to demonstrate what is involved in EmBitz development for STM32F103.
 
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
-![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/11-Workspace.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/12-Workspace%20Sources.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/13-Workspace%20Headers.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/14-Workspace%20ASM%20Sources%20and%20Others.png)
+
+## Setup System View Description File (SVD)
+This step is required only once.
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/15-Select%20Debug%20Plugins%20SVD%20repository.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/16-SVD%20device%20selection.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/17-Store%20SVD%20file%20in%20common%20library.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/18-Set%20absolute%20path%20to%20SVD%20file.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/19-Confirm%20SVD%20path.png)
+
+## Edit the Main Function
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/20-Default%20Main_C.png)
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/21-Modified%20Main_C.png)
+
+## Build Hello World Project
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/22-F7%20(Build).png)
+
+## Start Debugging Session
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/22-F8%20(Start%20Debug%20Session).png)
+
+## Start Execution
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/23-F5%20(Run).png)
