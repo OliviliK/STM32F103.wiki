@@ -13,5 +13,40 @@ The default environment for STM32F103 includes the STM Standard Peripheral Libra
 
 ## Setup Project
 
-[New Project](STM32F103/BLOB/Images/HelloWorld/1-NewProject.png)
 ![New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/1-NewProject.png)
+
+![Select Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/2-Select%20STM%20Template.png)
+![Enter Project Title](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/3-Project%20Title.png)
+![Accept the Default Configurations](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/4-Default%20Configurations.png)
+![Select M3](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/5-Select M3.png)
+![Select STM32F10x](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/6-Select%20STM32F10x.png)
+![Select STM32F103C8](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/7-Select STM32F103C8.png)
+![Enable Semihosting](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/8-Enable Semihosting.png)
+![Use Default Debugger Interface](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/9-Default Debugger Interface.png)
+![Accept Interface Options](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/10-Debugger%20Interface%20Options.png)
+
+## Review Involved files
+These steps are not required.  They are shown to demonstrate what is involved in EmBitz development for STM32F103.
+
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
+![-Title-](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/)
