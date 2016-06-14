@@ -12,14 +12,36 @@ EmBitz has several benefits compared to other MCU IDEs.  This includes
 The default environment for STM32F103 includes the STM Standard Peripheral Library.  In this page, the whole library is included.  In the subsequent pages, only the required files will be included.
 
 ## Setup Project
+Once EmBitz IDE is started, select File menu and then New Project...
 
 ![New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/1-NewProject.png)
 
+From the Category pane, select ST-Micro ARM.  If you are doing large number of projects with the same F103, you can save one as User Template and skip over some of the subsequent selection steps.
+
 ![Select Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/2-Select%20STM%20Template.png)
+
+Enter a name (HelloWorld) for the project and select a folder where the project files will be stored.  This folder contains all required files and can be later moved into a different location.  If the external references are done with relative paths, then there are limitations in moving the folder around.  For that reason, in this tutorial, all external references are with absolute paths.
+
 ![Enter Project Title](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/3-Project%20Title.png)
+
+EmBitz allows one project to have several configurations for different usage cases.  The two default configurations are for
+* **Debug**, to enable functionality required for trouble shooting and quality assurance
+* **Release**, to optimize for speed, memory usage, or any other criteria
+
+The default settings are good for this tutorial.
+
 ![Accept the Default Configurations](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/4-Default%20Configurations.png)
+
+Select the Cortex family.  F103 is a member of Cortex M3 Device Family.
+
 ![Select M3](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/5-Select M3.png)
+
+Select the STM32F10x Device Series.
+
 ![Select STM32F10x](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/6-Select%20STM32F10x.png)
+
+From the pull-down list select STM32F103CB processor as used in Blue Pill. 
+
 ![Select STM32F103C8](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/7-Select STM32F103C8.png)
 ![Enable Semihosting](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/8-Enable Semihosting.png)
 ![Use Default Debugger Interface](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/9-Default Debugger Interface.png)
