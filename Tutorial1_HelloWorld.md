@@ -88,6 +88,8 @@ In Header SPL inc, there are the definition files for the Standard Peripheral Li
 
 ![Header Files](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/13-Workspace%20Headers.png)
 
+In the ASM Sources src folder, there is an assembly program that is executed on every startup.  There is no need to modify this file.  In the EmBitz Debug Interface Options, it can be selected if the debugger has its first breakpoint in the beginning of this assembly file or in the beginning of the main() function.
+
 In the Others  folder, readme.txt reminds that the memory locations and lengths in the loader files should be checked. That is not required, in case the normal project setup steps are taken.
 
 In the Others folder, the loader files allow the loading either into flash memory or SRAM memory.  The selection of the load target is done in EmBitz Project Build Options, by selecting the Linker script for the target device.  There is no need to modify these system files.
@@ -97,27 +99,64 @@ In the Others folder, the loader files allow the loading either into flash memor
 ## Setup System View Description File (SVD)
 This step is required only once.
 
+Start the SVD file selection by selecting the repository.
+
 ![Find the SVD Setup Dialog](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/15-Select%20Debug%20Plugins%20SVD%20repository.png)
+
+In the project setup, the vendor and device are already selected.  You have to select where to store the SVD file.
 
 ![Select SVD](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/16-SVD%20device%20selection.png)
 
+In this tutorial, I have created CommonLibs folder for all STM32F103 related library items and similar common files.  It is OK to store the SVD file somewhere else.
+
 ![Store SVD in Library Folder](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/17-Store%20SVD%20file%20in%20common%20library.png)
 
+By default, the location of the SVD file is shown as relative path.  I did modify manually the Destination path into absolute format.
+
 ![Change the Relative Path to Absolut](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/18-Set%20absolute%20path%20to%20SVD%20file.png)
+
+In the subsequent tutorial steps, the SVD file location is set in the Debug Interface Options.
 
 ![Confirm Absolute Path](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/19-Confirm%20SVD%20path.png)
 
 ## Edit the Main Function
 
+I did add the project name (Helloworld) in front of the file name (Main.c).  This is a good practice for the typical cases where there are several Main.c files open in EmBitz editor.
+
 ![Default Main Function](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/20-Default%20Main_C.png)
+
+Before the while(1) line, I did add printf("\fHello World\n"); line, where
+* \f will clear the Debugger-Target pane.  Without that, the pane will contain old text from past executions
+* \n will send a new line character to the Debugger - Target pane.  Without that the "Hello World" text would not be shown.
 
 ![Edited Main Function](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/21-Modified%20Main_C.png)
 
 ## Build Hello World Project
+
+The project build is done with F7.  The results are shown in the Build Messages pane.
+
 ![Build with F7](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/22-F7%20(Build).png)
 
 ## Start Debugging Session
+
+After a successful build, debugging session is started with F8. The layout is totally configurable in EmBitz. In this case the panes do show the following:
+* CPU registers
+* Project tree
+* Peripheral registers (as defined in SVD)
+* Files in EmBitz editor
+  * The Assembly file is shown, because the Run to main() option was not selected
+* Dissembly pane.  For assembly programs this is not relevant.  For C-programs, the dissembly shows the machine code created by compiler
+* Logs & Others as general location for useful information
+  * The sub-tabs are used to select what is shown
+  * In this case, the Debugger - Target is selected to show what the program is printing
 ![Start Debugger with F8](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/22-F8%20(Start%20Debug%20Session).png)
 
 ## Start Execution
+
+The program execution is started with F5. This will lead to the infinite loop with the while(1) statement.  Before that, the printf statement results are sent to the Debugger - Target pane.
+
 ![Start Execution with F5](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/23-F5%20(Run).png)
+
+The infinite loop is stopped with the Debugger Stop icon or with a selection in Debugger menu.  There is no function key for this.
+
+After the debugger is stopped, the debugger session is ended with F8.  This will reopen the EmBitz editor in the way it was before the debugger session started.
