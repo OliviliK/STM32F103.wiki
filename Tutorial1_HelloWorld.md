@@ -1,6 +1,6 @@
 # Hello World
 
-This tutorial page describes how to setup **EmBitz** IDE for STM32F103 and execute program displaying text "Hello World".  All detailed steps are shown here and it can look very long and tedious, but in practice all the required steps can be executed in 1 minute.
+This tutorial page describes how to setup **EmBitz** IDE for STM32F103 and execute a program displaying text "Hello World".  All detailed steps are shown here and it can look very long and tedious, but in practice all the required steps can be executed in 1 minute.
 
 EmBitz has several benefits compared to other MCU IDEs.  This includes
 
@@ -9,14 +9,14 @@ EmBitz has several benefits compared to other MCU IDEs.  This includes
 * Excellent debugger
 * Large number of supported platforms
 
-The default environment for STM32F103 includes the STM Standard Peripheral Library.  In this page, the whole library is included.  In the subsequent pages, only the required files will be included.
+The default environment for STM32F103 includes the STM Standard Peripheral Library.  In this tutorial step, the whole library is included.  In the subsequent pages, only the required files will be included.
 
 ## Setup Project
 Once EmBitz IDE is started, select File menu and then New Project...
 
 ![New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/1-NewProject.png)
 
-From the Category pane, select ST-Micro ARM.  If you are doing large number of projects with the same F103, you can save one as User Template and skip over some of the subsequent selection steps.
+From the Category pane, select STmicro-ARM.  If you are doing large number of projects with the same F103, you can save one as an User Template and skip over some of the subsequent selection steps.
 
 ![Select Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/2-Select%20STM%20Template.png)
 
@@ -24,9 +24,9 @@ Enter a name (HelloWorld) for the project and select a folder where the project 
 
 ![Enter Project Title](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/3-Project%20Title.png)
 
-EmBitz allows one project to have several configurations for different usage cases.  The two default configurations are for
-* **Debug**, to enable functionality required for trouble shooting and quality assurance
-* **Release**, to optimize for speed, memory usage, or any other criteria
+EmBitz allows one project to have several configurations for different usage cases.  The two default configurations are: 
+* **Debug**, to enable functionality required for trouble shooting, assurance checks, and quality assurance testing
+* **Release**, to optimize for speed, memory usage, or any other criteria for the final environment
 
 The default settings are good for this tutorial.
 
@@ -40,11 +40,11 @@ Select the STM32F10x Device Series.
 
 ![Select STM32F10x](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/6-Select%20STM32F10x.png)
 
-From the pull-down list select STM32F103CB processor as used in Blue Pill. 
+From the pull-down list select STM32F103CB processor as used in Blue Pill board. 
 
 ![Select STM32F103C8](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/7-Select STM32F103C8.png)
 
-The HelloWorld project uses printf call that prints to a pane in EmBitz IDE through ST-LINK connection.  This feature is known as **Semihosting**.  It works only for Debug configuration.  For other confugurations, the print functionality is available through USB or UART connection for applications such as KiTTY, Processing, and Python. By default, this feature is unselected.
+The HelloWorld project uses printf call that prints to a pane in EmBitz IDE through ST-LINK connection.  This feature is known as **Semihosting**.  It works only in Debug configuration.  For other configurations, the print functionality is available through USB or UART connection connected to applications such as KiTTY, Processing, and Python. By default, this feature is unselected.
 
 By default, the STMicroelectronics **Standard Peripheral Library** is selected.  This is proper for the HelloWorld project. In the subsequent tutorial steps, the SPL is not used in the default way.
 
@@ -72,9 +72,25 @@ By default, the files used in the project are shown in the project tree organize
 
 ![Workspace Overview](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/11-Workspace.png)
 
+There are several options how to show the included files.  In this case, the files are shown in the way how they are stored in the subfolders of the project folder.
+
+In Sources SPL src folder, there is **misc.c** for miscellaneous functions and there are several files for the peripheral devices.
+
+In Sources src folder, there is **main.c** for the main program and **system_stm32f10x.c** for setting the clock speed and doing similar initialization steps.  In a typical case, there is no need to modify this system file.
+
 ![Source Files](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/12-Workspace%20Sources.png)
 
+In the Headers cmsis (Cortex Microcontroller Software Interface Standard) folder. there are core definition files created by ARM Limited.  There is no need to modify them.  The EmBitz Project Build Options can be used to setup #define constants to control how these files are used.
+
+In Headers inc folder, there are standard system files from STMicroelectronics. There is no need to modify them.  The EmBitz Project Build Options can be used to setup #define constants to control how these files are used.  The comments in these files are promoting direct editing of them, but that is not recommended.
+
+In Header SPL inc, there are the definition files for the Standard Peripheral Library (SPL).
+
 ![Header Files](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/13-Workspace%20Headers.png)
+
+In the Others  folder, readme.txt reminds that the memory locations and lengths in the loader files should be checked. That is not required, in case the normal project setup steps are taken.
+
+In the Others folder, the loader files allow the loading either into flash memory or SRAM memory.  The selection of the load target is done in EmBitz Project Build Options, by selecting the Linker script for the target device.  There is no need to modify these system files.
 
 ![ASM and Others](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/HelloWorld/14-Workspace%20ASM%20Sources%20and%20Others.png)
 
