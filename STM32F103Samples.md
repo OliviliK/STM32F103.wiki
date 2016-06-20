@@ -1,6 +1,8 @@
 #STM32F103 and GD32F103 Sample Boards
 
-I have done the software testing with the following boards.  Click the highlighted name in the first column for detailed information.  There are tens or perhaps hundreds of other F103 boards available and several users have created their own boards by using the low cost board manufacturing vendors.
+I have done the software testing with the following boards.  **Click the highlighted name** in the first column for detailed information.  There are tens or perhaps hundreds of other F103 boards available and several users have created their own boards by using the low cost board manufacturing vendors.
+
+**Scroll right** to see the complete content of the table
 
 | Name | Mfct | Price | Processor | Speed MHz | Flash kB | SRAM kB | Package | I/O Pins | SWD | UART | Usr Btn | Usr LED | Dimensions XxWXL in | Weight | Mount |
 |---|---|---:|---|---:|---:|---:|---:|---:|---|---|---|---|---|---:|---|
