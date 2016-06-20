@@ -11,11 +11,11 @@ I have done the software testing with the following boards.  Click the highlight
 |**[ME V5.02](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | ME | $5.10  | STM32F103C8T6 | 72 | 64 | 20 | 48 | 35 | JTAG | hdr |  | PD2 | 0.46x1.78x2.47 | 18 | 4 holes |
 |**[GD Red Pill](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | Unknown | $5.10  | GD32F103C8T6 | 72, 96, 108, 120 | 64 | 20 | 48 | 30 | hdr |  |  |  | 0.72x1.00x2.44 | 8 | BrBrd |
 |**[BTE14-07](https://github.com/OliviliK/STM32F103/wiki/F103CB)** | Baite | $4.00  | STM32F103CBT6 | 72 | 128 | 20 | 48 | 31 |  |  | PB8 | PB1 | 0.26x0.73x2.10 | 4 | BrBrd |
-|**[LC Tech RB](https://github.com/OliviliK/STM32F103/wiki/F103RB)** | LC_Technology | $9.88  | STM32F103RBT6 | 72 | 128 | 20 | 64 | 51 | JTAG | hdr |  |  | 0.47x1.41x2.28 | 15 |  |
+|**[LC Tech RB](https://github.com/OliviliK/STM32F103/wiki/F103RB)** | LC Technology | $9.88  | STM32F103RBT6 | 72 | 128 | 20 | 64 | 51 | JTAG | hdr |  |  | 0.47x1.41x2.28 | 15 |  |
 |**[Nucleo-F103RB](https://github.com/OliviliK/STM32F103/wiki/F103RB)** | STM | $15.32  | STM32F103RBT6 | 72 | 128 | 20 | 64 | 51 | USB |  | PC13 | PA5 | 0.75x2.75x3.28 | 33 | 3 holes |
 |**[MiniF103R](https://github.com/OliviliK/STM32F103/wiki/F103RB)** | Unknown | $12.57  | STM32F103RBT6 | 72 | 128 | 20 | 64 | 51 | JTAG | USB | PC0, PC1 |  | 0x92x2.67x3.65 | 38 | 4 holes |
 |**[ME V1.02](https://github.com/OliviliK/STM32F103/wiki/F103RC)** | ME | $9.88  | STM32F103RCT6 | 72 | 128 | 20 | 64 | 53 | JTAG | hdr |  | PD2 | 0.46x1.97x2.76 | 22 | 4 holes |
-|**[VCC-GND](https://github.com/OliviliK/STM32F103/wiki/F103VC)** | vcc.gnd.taobao | $10.72  | STM32F103VCT6 | 72 | 256 | 48 | 100 | 80 | hdr |  |  | PB9 | 0x23x1.55x1.95 | 8 |  |
+|**[VCC-GND](https://github.com/OliviliK/STM32F103/wiki/F103VC)** | vcc.gnd taobao | $10.72  | STM32F103VCT6 | 72 | 256 | 48 | 100 | 80 | hdr |  |  | PB9 | 0x23x1.55x1.95 | 8 |  |
 |**[ME F103/F407](https://github.com/OliviliK/STM32F103/wiki/F103VE)** | ME | $12.00  | STM32F103VET6 | 72 | 512 | 64 | 100 | 78 | hdr | hdr |  |  | 0.53x2.44x3.73 | 34 | 8 holes |
-|**[LC Tech ZE](https://github.com/OliviliK/STM32F103/wiki/F103ZE)** | LC_Technology | $12.99  | STM32F103ZET6 | 72 | 512 | 64 | 144 |  | JTAG | hdr |  |  |  |  |  |
-|**[VCC-GND ZE](https://github.com/OliviliK/STM32F103/wiki/F103ZE)** | vcc.gnd.taobao | $13.98  | STM32F103ZET6 | 72 | 512 | 64 | 144 |  | hdr |  |  |  |  |  |  |
+|**[LC Tech ZE](https://github.com/OliviliK/STM32F103/wiki/F103ZE)** | LC Technology | $12.99  | STM32F103ZET6 | 72 | 512 | 64 | 144 |  | JTAG | hdr |  |  |  |  |  |
+|**[VCC-GND ZE](https://github.com/OliviliK/STM32F103/wiki/F103ZE)** | vcc.gnd taobao | $13.98  | STM32F103ZET6 | 72 | 512 | 64 | 144 |  | hdr |  |  |  |  |  |  |
