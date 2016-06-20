@@ -4,7 +4,7 @@ I have done the software testing with the following boards.  **Click the highlig
 
 **Scroll right** to see the complete content of the table
 
-| Name | Mfct | Price | Processor | Speed MHz | Flash kB | SRAM kB | Package | I/O Pins | SWD | UART | Usr Btn | Usr LED | Dimensions XxWXL in | Weight | Mount |
+| Name | Mfct | Price | Processor | Speed MHz | Flash kB | SRAM kB | Package | I/O Pins | SWD | UART | Usr Btn | Usr LED | Dimensions XxWxL in | Weight | Mount |
 |---|---|---:|---|---:|---:|---:|---:|---:|---|---|---|---|---|---:|---|
 |**[TinySTM103T](https://github.com/OliviliK/STM32F103/wiki/F103TB)** | PowerMCU | $6.11  | STM32F103TBU6 | 72 | 128 | 20 | 36 | 25 | hdr | hdr |  |  |  |  | BrBrd |
 |**[Blue Pill](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | Unknown | $1.96  | STM32F103C8T6 | 72 | 64 | 20 | 48 | 32 | hdr |  |  | PC13 | 0.45x0.89x2.27 | 6 | BrBrd |
