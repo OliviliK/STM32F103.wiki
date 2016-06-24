@@ -6,7 +6,7 @@ I have done the software testing with the following boards.  **Click the highlig
 
 | Name | Mfct | Price | Processor | Speed MHz | Flash kB | SRAM kB | Package | I/O Pins | SWD | UART | Usr Btn | Usr LED | Dimensions XxWxL in | Weight | Mount |
 |---|---|---:|---|---:|---:|---:|---:|---:|---|---|---|---|---|---:|---|
-|**[TinySTM103T](https://github.com/OliviliK/STM32F103/wiki/F103TB)** | PowerMCU | $6.11  | STM32F103TBU6 | 72 | 128 | 20 | 36 | 25 | hdr | hdr |  |  |  |  | BrBrd |
+|**[HY Tiny](https://github.com/OliviliK/STM32F103/wiki/F103TB)** | PowerMCU | $6.11  | STM32F103TBU6 | 72 | 128 | 20 | 36 | 25 | hdr | hdr |  |  |  |  | BrBrd |
 |**[Blue Pill](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | Unknown | $1.96  | STM32F103C8T6 | 72 | 64 | 20 | 48 | 32 | hdr |  |  | PC13 | 0.45x0.89x2.27 | 6 | BrBrd |
 |**[Smart V2.0](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | Unknown | $3.69  | STM32F103C8T6 | 72 | 64 | 20 | 48 | 33 | JTAG |  | PA0 | PC13 | 0.45x1.66x2.18 | 13 | DblBB |
 |**[Demo Board](https://github.com/OliviliK/STM32F103/wiki/F103C8)** | Unknown | $4.37  | STM32F103C8T6 | 72 | 64 | 20 | 48 | 35 | JTAG | hdr |  | PC13 | 0.51x1.44x2.90 | 15 | DblBB |
