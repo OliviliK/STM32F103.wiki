@@ -7,7 +7,7 @@ It is assumed that the reader is familiar with tutorial step 1 or the practices 
   * SPL is not used
   * instead of STM32F103C8T6 the target platform is STM32F103R8T6
 
-## LOCM3 Installation
+## 1. LOCM3 Installation
 
 The LOCM3 in GitHub cannot be used directly due to a set of missing files.  Those files are created with make procedure and a Python program.  This can be done on Linux platform.  If done on Windows, the make system is not working as expected.
 
@@ -17,3 +17,33 @@ A fix for the LOCM3 installation on Windows is shown in a [Blog Posting](http://
   * STM32 directory
 
 At the moment, the only file in STM32 is STM32F103xx.svd, but the initialization and loading files that are now stored in project directories could be moved there.  The contiki directory will be filled once the tutorial demonstrated the protothread usage.
+
+## 2. New Project, LOCM3_F103RB
+
+Use the standard STM32 template in EmBitz to create a new STM32F103RB project without using SPL and without enabling semihosting.
+
+### 2.1 Clean the Main.c File
+
+Update the file header comments and clean up the code.
+
+![Empty Main.c](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/01_Main_c.png)
+
+### 2.2 Build and Upload the File
+
+With debugger disassembly pane, review that the application is really the smallest possible.
+
+![Smallest Application](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/02_Disassembly.png)
+
+### 2.3 Modify Project Settings
+
+Check that the semihosting is not enabled.
+
+![Semihosting is Disabled](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/03_NoSemiHosting.png)
+
+Show the current **Search Directories**.
+
+![View the Default Search Directories](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/04_ProjectBuild_Default.png)
+
+Remove .\cmsis and add **S:\libopencm3\include**
+
+![Update Default Search Directories](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/05_ProjectBuild_Modified.png)
