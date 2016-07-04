@@ -85,7 +85,44 @@ The **vector_nvic.c** has to be removed because it is not compatible with the fr
 
 ![Remove vector_nvic.c](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/12_ProjectTree_RemoveVectorNVIC.png)
 
-After these cleanup steps, the updated project tree is
+### 2.4.2 Add Common C files
+
+Add the LOCM3 lib files at **S:\libopencm3\lib\stm32\common**.
+
+Remove all common files that are not used by f1 processors, such as those that are used by
+  * f24, that means STM32F2xx and STM32F4xx
+  * f234
+  * f0234
+  * l01
+  * l01f024
+
+Remove also the following
+  * adc_common_v2
+  * adc_common_v2_multi
+  * crs_common_all
+  * hash_common
+  * usart_common_v2
+
+After this, the remaining C files are
+  * adc_common_v1.c
+  * crc_common_all.c
+  * dac_common_all.c
+  * dma_common_l1f013.c
+  * exti_common_all.c
+  * flash_common_f01.c
+  * gpio_common_all.c
+  * i2c_common_all.c
+  * iwdg_common_all.c
+  * pwr_common_all.c
+  * rcc_common_all.c
+  * spi_common_all.c
+  * spi_common_l1f124.c
+  * st_usbfs_core.c
+  * timer_common_all.c
+  * usart_common_all.c
+  * usart_common_f124.c
+
+After these addition and cleanup steps, the updated project tree is
 
 ![Project Tree](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/13_ProjectTree_Updated.png)
 
