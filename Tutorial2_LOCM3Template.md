@@ -49,6 +49,7 @@ Remove .\cmsis and add **S:\libopencm3\include**
 ![Update Default Search Directories](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/05_ProjectBuild_Modified.png)
 
 In Project Build Options add #define **STM32F1** both for debug and release targets.  This symbol is used in LOCM3 files. By default debug target is selected and no symbols are shown.  When selecting project name (LOCM3_F103RB), the existing symbols, **STM32F103RB** and **STM32F10x_MD**, are shown.  The first symbol defines the used memory sizes and the second symbol defines which registers are available for applications.
+
 ![#define Symbols](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/06_ProjectBuild_Defines.png)
 
 ## 2.4 Update Project Directory Tree
@@ -69,10 +70,51 @@ Add the LOCM3 lib files at **S:\libopencm3\lib\stm32\f1**.
 ![Add Recursive Command](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/09_ProjectTree_AddRecursively.png)
 
 Observe that some files are excluded by default.
+
 ![List all the files in the selected directory](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/10_ProjectTree_MultipleSelection.png)
 
 Add all files both for debug and release targets.
 
+### 2.4.1 Remove D files and vector_nvic.c
+
 Use a wild card command to remove all the D files.  These were created by the make command, but are not used by EmBitz.
 
 ![Remove D Files](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/11_ProjectTree_RemoveDSources.png)
+
+The **vector_nvic.c** has to be removed because it is not compatible with the framwork supported by EnBitz.
+
+![Remove vector_nvic.c](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/12_ProjectTree_RemoveVectorNVIC.png)
+
+After these cleanup steps, the updated project tree is
+
+![Project Tree](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/13_ProjectTree_Updated.png)
+
+# 3. Save Project Template
+
+After these steps, the project can be saved as a template to expedite the setup of projects using LOCM3.
+
+## 3.1 Save Command
+
+Use the save project as template command in File menu.
+
+![Save Project as Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/14_SaveAsTemplate.png)
+
+For simplicity, we can leave the project name as the template name.
+
+![Template Name](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/15_TemplateName.png)
+
+These steps will create directories and files in **C:\Users\<user name>\AppData\Roaming\EmBitz\0.40\UserTemplates\LOCM3_F103RB**.
+
+![Template Files and Directories](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/16_Template_Directory.png)
+
+## 4. Use Template
+
+Next time, when starting a new project use **new from template** command.
+
+![New From Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/17_UseTemplate.png)
+
+Create a new directory for the new project.  You can use the same name for directory and project as is common practice.  In this case, the directory name is UseTemplate and project name is LOCM3_Test.
+
+![Template based New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/18_TargetLocation.png)
+
+The next pages in this tutorial demonstrate the LOCM3 functionality using this template.
