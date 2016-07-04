@@ -58,6 +58,8 @@ After starting the project with EmBitz template, there are items that will not b
 ![Default Tree](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/07_ProjectTree_Default.png)
 
 Use the **remove file from project** command (right click on file name and remove the following files:
-  * uno
+  * all 3 cmsis files
+  * readme.txt
+  * stm32F103rb_sram.ld
 
 ![Cleaned Tree](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/08_ProjectTree_Cleaned.png)
