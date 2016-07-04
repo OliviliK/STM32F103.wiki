@@ -47,3 +47,6 @@ Show the current **Search Directories**.
 Remove .\cmsis and add **S:\libopencm3\include**
 
 ![Update Default Search Directories](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/05_ProjectBuild_Modified.png)
+
+In Project Build Options add #define **STM32F1** both for debug and release targets.  This symbol is used in LOCM3 files. By default debug target is selected and no symbols are shown.  When selecting project name (LOCM3_F103RB), the existing symbols, **STM32F103RB** and **STM32F10x_MD**, are shown.  The first symbol defines the used memory sizes and the second symbol defines which registers are available for applications.
+![#define Symbols](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/06_ProjectBuild_Defines.png)
