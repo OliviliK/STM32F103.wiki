@@ -63,3 +63,16 @@ Use the **remove file from project** command (right click on file name and remov
   * stm32F103rb_sram.ld
 
 ![Cleaned Tree](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/08_ProjectTree_Cleaned.png)
+
+Add the LOCM3 lib files at **S:\libopencm3\lib\stm32\f1**.
+
+![Add Recursive Command](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/09_ProjectTree_AddRecursively.png)
+
+Observe that some files are excluded by default.
+![List all the files in the selected directory](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/10_ProjectTree_MultipleSelection.png)
+
+Add all files both for debug and release targets.
+
+Use a wild card command to remove all the D files.  These were created by the make command, but are not used by EmBitz.
+
+![Remove D Files](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/11_ProjectTree_RemoveDSources.png)
