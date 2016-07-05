@@ -85,7 +85,11 @@ The **vector_nvic.c** has to be removed because it is not compatible with the fr
 
 ![Remove vector_nvic.c](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/LOCM3Template/12_ProjectTree_RemoveVectorNVIC.png)
 
-### 2.4.2 Add Common C files
+### 2.4.2 Add CM3 C files
+
+Add the LOCM3 lib files at **S:\libopencm3\lib\cm3**.
+
+### 2.4.3 Add Common C files
 
 Add the LOCM3 lib files at **S:\libopencm3\lib\stm32\common**.
 
