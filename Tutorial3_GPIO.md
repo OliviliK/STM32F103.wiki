@@ -5,5 +5,7 @@ This tutorial demonstrates how the template created in [tutorial step 2](https:/
 Additional demonstrations are for 
   * Bit-Banding usage with LOCM3
   * Data Watchpoint and Trace Unit (DWT) usage for time measurements and delays
+  * EmBitz optimization impact to performance
 
+![New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/01_New_Project.png)
 
