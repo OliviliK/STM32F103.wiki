@@ -37,7 +37,13 @@ Don't forget to enter GPIO_in_out in front of Main.c because quite often you wil
 
 #### 1.2.2 Include Files
 
-Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio**). Look [tutorial 2](https://github.com/OliviliK/STM32F103/wiki/Tutorial2_LOCM3Template) step 2.3 to see how **S:\libopencm3\include** was added as search directory.  In other words <libopencm3/stm32/rcc.h> is located at _S:/libopencm3/include/libopencm3/stm32/rcc.h_
+Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio**). Look [tutorial 2](https://github.com/OliviliK/STM32F103/wiki/Tutorial2_LOCM3Template) step 2.3 to see how **S:\libopencm3\include** was added as search directory.  In other words <libopencm3/stm32/rcc.h> is located at _S:/libopencm3/include/libopencm3/stm32/rcc.h_, where S: is a Windows drive mapped to the real location of libopencm3.
+
+#### 1.2.3 RCC Initialization
+
+The STM MCU devices are intended for battery operated applications where power consumption is critical.  For that reason there are several mechanisms to manage power usage.  One of those is the clock signal for peripheral devices.  Each GPIO port has its own clock signal. The Port A and Port C are activated by
+  `rcc_peripheral_clcok_enable(RCC_GPIOA);`
+
 
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
 
