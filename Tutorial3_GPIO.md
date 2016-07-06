@@ -58,6 +58,41 @@ The setup has two parameter **mode** and **configuration**. The available modes 
   * Output mode at 2 MHz maximum speed
   * Output mode at 50 MHz maximum speed
 
+If mode specifies input, configuration can be
+
+  * Analog input
+  * Floating input
+  * Pull up/down input
+
+If mode specifies output, configuration can be
+
+  * Digital push-pull
+  * Digital open drain
+  * Alternate function push-pull or analog output
+  * Alternate function open drain or analog output
+
+If node/configuration specifies pull up/down input, then a gpio_clear call is used to select pull down resistor and gpio_set call is used to select pull down resistor.  For example if a simple button is used, then it can be
+
+  * connected to VCC and the input should use pull down resistor (default after reset)
+  * connected to GND and the input should use pull up resistor using gpio_set call
+
+#### 1.2.5 GPIO Read and Write
+
+The 'gpio_port_read(GPIOC)' function reads the current value of all 16 pins connected to Port C. A mask, such as '& BIT13', has to be used to read a single pin (or multiple pins). The blue user button is a switch connected between the input and GND.  Externally, the input is connected to VCC through a resistor that is charging a capacitor connected to ground for filtering.  In other words, the capacitor is parallel with the switch.
+
+When the blue user button is pressed, the pin value is 0. An unpressed button returns 1.
+
+The 'gpio_set(GPIOA,GPIO5)' and 'gpio_clear(GPIOA,GPIO5)' functions are used to write 1 or 0 to pin PA5.  The green LED and a resistor is connected between the output and GND.  In other words, by writing 1 turns the LED on.
+
+#### 1.2.6 Button Wave Forms
+
+The PC13 is used as an digital input, but the actual signal is an analog voltage.  When the button is pressed, the perceived value goes from 1 to 0 "immediately" and the capacitor filters out all the bouncing effects. This is not guaranteed in all conditions. 
+
+[Falling Edge](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04a_PC13_FallingEdge.png)
+
+If PC13 is connected with pull down resistor to GND then it is working against the external resistor.  When the button is released, there are some bouncing effects as can be seen below.
+
+
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
 
 ![Default_Optimization](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/06_Default_Optimizatioon.png)
