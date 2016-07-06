@@ -42,8 +42,21 @@ Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio*
 #### 1.2.3 RCC Initialization
 
 The STM MCU devices are intended for battery operated applications where power consumption is critical.  For that reason there are several mechanisms to manage power usage.  One of those is the clock signal for peripheral devices.  Each GPIO port has its own clock signal. The Port A and Port C are activated by
+
   `rcc_peripheral_clcok_enable(RCC_GPIOA);`
 
+  `rcc_peripheral_clcok_enable(RCC_GPIOC);`
+
+#### 1.2.4 GPIO Setup
+
+After the MCU reset, all GPIO pins are set to Floating Digital Inputs.  This means that a setup is not required for active inputs where the voltage is driven both towards GND and VCC.  Due to static charges, an unconnected Floating Digital Input can read either 0 or 1.
+
+The setup has two parameter **mode** and **configuration**. The available modes are
+
+  * Input (default after reset)
+  * Output mode at 10 MHz maximum speed
+  * Output mode at 2 MHz maximum speed
+  * Output mode at 50 MHz maximum speed
 
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
 
