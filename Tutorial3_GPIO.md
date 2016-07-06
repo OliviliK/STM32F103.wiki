@@ -88,7 +88,7 @@ The 'gpio_set(GPIOA,GPIO5)' and 'gpio_clear(GPIOA,GPIO5)' functions are used to 
 
 The PC13 is used as an digital input, but the actual signal is an analog voltage.  When the button is pressed, the perceived value goes from 1 to 0 "immediately" and the capacitor filters out all the bouncing effects. This is not guaranteed in all conditions. 
 
-[Falling Edge](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04a_PC13_FallingEdge.png)
+![Falling Edge](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04a_PC13_FallingEdge.png)
 
 If PC13 is connected with pull down resistor to GND then it is working against the external resistor.  When the button is released, there are some bouncing effects as can be seen below.
 
