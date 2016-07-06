@@ -90,9 +90,11 @@ The PC13 is used as an digital input, but the actual signal is an analog voltage
 
 ![Falling Edge](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04a_PC13_FallingEdge.png)
 
-If PC13 is connected with pull down resistor to GND then it is working against the external resistor.  When the button is released, there are some bouncing effects as can be seen below.
+If PC13 is connected with pull down resistor to GND then it is working against the external resistor.  When the button is released, there are some bouncing effects as can be seen below.  See the 3 shark teeth before a continuous starts.  Another observation is that the MCU uses a lower threshold value than the logic analyzer.  This creates the illusion that the LED is turned on, before the button is released.
 
 ![Rising Edge ODR = 0](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04b_PC13_RisingEdge_ODR0.png)
+
+If PC13 is connected with pull up resistor to VCC then it is supporting the external resistor.  When the button is released, the are less bouncing effects.
 
 ![Rising Edge ODR = 1](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04c_PC13_RisingEdge_ODR1.png)
 
