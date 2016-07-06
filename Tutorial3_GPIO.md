@@ -27,9 +27,17 @@ Select the **User templates** and **LOCM3_F103RB**
 
 ### 1.2 GPIO_in_out Program
 
-Open the main.c program and modify the template text to the following.  Don't forget to enter GPIO_in_out in front of Main.c because quite often you will have multiple main.c programs open and you need to avoid the hazard to modify a wrong one.
+Open the main.c program and modify the template text to the following.
+
+#### 1.2.1 Update Header Text
+
+Don't forget to enter GPIO_in_out in front of Main.c because quite often you will have multiple main.c programs open and you need to avoid the hazard to modify a wrong one.
 
 ![Basic IO](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04_Basic_IO.png)
+
+#### 1.2.2 Include Files
+
+Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio**). Look [tutorial 2](https://github.com/OliviliK/STM32F103/wiki/Tutorial2_LOCM3Template) step 2.3 to see how **S:\libopencm3\include** was added as search directory.
 
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
 
@@ -78,6 +86,4 @@ Open the main.c program and modify the template text to the following.  Don't fo
 ![Opt1 gpio Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/27_GpioO1_Waveform.png)
 
 ![Opt0 gpio Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/28_GpioO0_Waveform.png)
-
-
 
