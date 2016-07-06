@@ -7,12 +7,27 @@ Additional demonstrations are for
   * Data Watchpoint and Trace Unit (DWT) usage for time measurements and delays
   * EmBitz optimization impact to performance
 
+## 1. GPIO Project
+
+The first project is for a Nucleo-F103RB program that copes the value of the blue user button (PC13) to the green LED (PA5).  If you are using different board, adjust these pin assignments accordingly.
+
+### 1.1 GPIO_in_out Project
+
+When starting EmBitz, you see the New from template dialog when creating a **New project**.
 
 ![New Project](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/01_New_Project.png)
 
+Select the **User templates** and **LOCM3_F103RB**
+
 ![New_From_User Template](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/02_New_From_UserTemplate.png)
 
+**Make new folder** for the new project. After creating the folder, select it again to get rigth text into Folder field. Use **GPIO_in_out** both as the folder name and the project name.
+
 ![New_Project_Location](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/03_New_Project_Location.png)
+
+### 1.2 GPIO_in_out Program
+
+Open the main.c program and modify the template text to the following.  Don't forget to enter GPIO_in_out in front of Main.c because quite often you will have multiple main.c programs open and you need to avoid the hazard to modify a wrong one.
 
 ![Basic IO](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04_Basic_IO.png)
 
