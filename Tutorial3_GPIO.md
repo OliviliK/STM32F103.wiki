@@ -37,7 +37,7 @@ Don't forget to enter GPIO_in_out in front of Main.c because quite often you wil
 
 #### 1.2.2 Include Files
 
-Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio**). Look [tutorial 2](https://github.com/OliviliK/STM32F103/wiki/Tutorial2_LOCM3Template) step 2.3 to see how **S:\libopencm3\include** was added as search directory.
+Add paths for Reset and Clock Control (**rcc**) and General Purpose I/O (**gpio**). Look [tutorial 2](https://github.com/OliviliK/STM32F103/wiki/Tutorial2_LOCM3Template) step 2.3 to see how **S:\libopencm3\include** was added as search directory.  In other words <libopencm3/stm32/rcc.h> is located at _S:/libopencm3/include/libopencm3/stm32/rcc.h_
 
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
 
