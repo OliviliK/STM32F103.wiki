@@ -163,21 +163,58 @@ In this simplified implementation of microsecond delay (delay_us), a rough assum
 
 ![Blink](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/12_Blink.png)
 
+The delay value is controlled by the blue user button (PC13).
 
+  * when button is down, the pin value is 1, and the delay value is 50000 us (= 50 ms)
+  * when button is up, the pin value is 0, and the delay value is 200000 us (= 200 ms)
+
+In other words, the button allows changing the blinking frequency between 2.5 Hz and 10 Hz.
+
+## 4. Speed Measurements
+
+This program allows easy performance comparison between the bit-banding and normal library calls.  In both cases, the output is changed without any delays 10 times generating 5 narrow pulses.
 
 ![Speed Measurement](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/13_SpeedMeasurement.png)
 
+### 4.1 Optimization Level 0, No Optimization
+
+#### 4.1.1 Level 0 Code
+
+Bit-Banding code
+
 ![Speed Opt0 bb](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/14_SpeedO0_bb.png)
+
+Gpio library call code
 
 ![Speed Opt0 gpio](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/15_SpeedO0_gpio.png)
 
+#### 4.1.2 Level 0 Results
+
+The bit-banding takes 132 cycles (less than 2 us) and the library calls take 410 cycles (less than 6 us).
+
 ![Speed Opt0 results](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/16_SpeedO0_results.png)
+
+### 4.2 Level 1 Optimization
+
+Bit-banding code.
 
 ![Speed Opt1 bb](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/17_SpeedO1_bb.png)
 
+Library call code.
+
 ![Speed Opt1 gpio](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/18_SpeedO1_gpio.png)
 
+#### 4.2.1 Level 1 Results
+
+The bit-banding takes 77 cycles (1 us) and the library calls take 145 cycles (2 us).
+
 ![Speed Opt1 results](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/19_SpeedO1_results.png)
+
+### 4.3 Level 2 Optimization Results
+
+These results were not as expected. The performance is lower than with level 1.
+The bit-banding takes 78 cycles (1 us) and the library calls take 219 cycles (3 us).
+ 
 
 ![Speed Opt2 results](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/20_SpeedO2_results.png)
 
