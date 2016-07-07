@@ -218,19 +218,55 @@ The bit-banding takes 78 cycles (1 us) and the library calls take 219 cycles (3 
 
 ![Speed Opt2 results](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/20_SpeedO2_results.png)
 
+## 5. Using Macros to Read and Write GPIO Pins
+
+To avoid the library calls, code can be generated locally by using macros.  In this example, the macros are created to be compatible with the library calls.  This methodology allows a quick sifting between macros and library calls without application code changes.  By commenting out the macro definitions, the library calls will be used.
+
 ![Use Macro](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/21_UseMacro.png)
 
+### 5.1 Level 2 Macro Code
+ 
 ![Speed Opt2 macro](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/22_SpeedO2_Macro.png)
+
+### 5.2 Level 2 Macro results
+
+The bit-banding takes 76 cycles (1 us) and the library calls take 45 cycles (0.6 us).
 
 ![Speed Opt2 macro results](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/23_SpeedO2_Macro_Results.png)
 
+## 6. Measurements with Logic Analyzer
+
+### 6.1 Bit-Banding
+
+Generated frequency is 6.1 MHz.
+
 ![Bit-Band Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/24_BB_Waveform.png)
+
+### 6.2 Level 2 Macros
+
+Generated frequency is 17.9 MHz.
 
 ![Opt2 Macro Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/25_MacroO2_Waveform.png)
 
+### 6.3 Level 2 Library Calls
+
+Generated frequency is 1.9 MHz.
+
 ![Opt2 gpio Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/26_GpioO2_Waveform.png)
+
+### 6.4 Level 1 Library Calls
+
+Generated frequency is 3.0 MHz.
 
 ![Opt1 gpio Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/27_GpioO1_Waveform.png)
 
+### 6.4 Level 0 Library Calls
+
+Generated frequency is 1.0 MHz.
+
 ![Opt0 gpio Waveform](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/28_GpioO0_Waveform.png)
+
+### 6.5 Summary
+
+By using macros the I/O speed can be improved by a factor close to 20 compared to unoptimized code.
 
