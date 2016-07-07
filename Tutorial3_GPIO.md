@@ -74,7 +74,7 @@ If mode specifies output, configuration can be
 If node/configuration specifies pull up/down input, then a gpio_clear call is used to select pull down resistor and gpio_set call is used to select pull down resistor.  For example if a simple button is used, then it can be
 
   * connected to VCC and the input should use pull down resistor (default after reset)
-  * connected to GND and the input should use pull up resistor using gpio_set call
+  * connected to GND and the input should use pull up resistor using **gpio_set** call
 
 #### 1.2.5 GPIO Read and Write
 
@@ -94,27 +94,76 @@ If PC13 is connected with pull down resistor to GND then it is working against t
 
 ![Rising Edge ODR = 0](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04b_PC13_RisingEdge_ODR0.png)
 
-If PC13 is connected with pull up resistor to VCC then it is supporting the external resistor.  When the button is released, the are less bouncing effects.  There are two smaller shark teeth.
+If PC13 is connected with pull up resistor to VCC then it is supporting the external resistor.  This can be done with
+
+**`gpio_set(GPIOC,GPIO13);`**
+
+When the button is released, the are less bouncing effects.  There are two smaller shark teeth.
 
 ![Rising Edge ODR = 1](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/04c_PC13_RisingEdge_ODR1.png)
 
 ### 1.3 Compiled Code
 
+By default, the code is compiled without any optimization. You can observe the main pattern, how the parameters are transferred through registers r0 - r3 and the return value is transferred through r0.  The code size in the while loop is 0x204 - 0x1e2 = 34 bytes.
+
 ![Default_Compiled_Code](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/05_Default_Compiled_Code.png)
+
+Press **Alt-F7** to see Project build options.  Those can be changed to every target, such as debug and release, individually or by selecting project name in left upper corner, all targets at the same time.  The Optimization dialog is not selected as default, the dialog selection is in field called categories.
 
 ![Default_Optimization](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/06_Default_Optimizatioon.png)
 
+Change the optimization for speed.
+
 ![Optimized_Speed](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/07_Optimized_Speed.png)
+
+Load the optimized code to target (use F8) and observe how the size is reduce to 0x1FE - 0x1E0 = 30 bytes.
 
 ![Optimized_Compilation](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/08_Optimized_Compilation.png)
 
+## 2. Bit-banding Usage for GPIO Read and Write
+
+This technology is defined for Cortex M3 and M4.  It has it's unique advantages as described in [blog post](http://olliesworkshops.blogspot.com/2016/06/cortex-m3-gbio-register-access-with.html). It is not supported in Cortex M7. It is faster than any library call mechanism.  It is slower than macro based invocations in case the target pin is known at build time.
+
+If a target pin is identified at run-time, then two parameter values (port and pin) have to be processed.  In that case bit-banding is faster and simpler.
+
+Because Bit-banding is not widely known and understood, it would be better to use the standard methods for readability.
+
+Here is the same program that copies blue user button into green led. The bit-banding functions, such as BBIO_PERIPH is defined in <libopencm3/cm3/common.h>.
+
 ![BitBand_IO](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/09_BitBand_IO.png)
+
+In the input_pin and output_pin functions, the magic numbers have the following explanations
+
+  * 0x42210100 = 0x4200 0000 for peripheral bit band area, 0x21 0000 for GPIO offset in that area, 0x100 for IDR offset
+  * 0x42210180 = 0x4200 0000 for peripheral bit band area, 0x21 0000 for GPIO offset in that area, 0x180 for ODR offset
+  * 0x8000 = number of bytes used by each GPIO port in bit-banding area
+  * 4 = allocate a full 32-bit word for every bit in peripheral registers
+
+
+### 2.1 Compiled BB Default Code
+
+The while loop code size is reduced to 0x296 - 0x28C = 10 bytes.
 
 ![BB_Default_Optimization](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/10_BB_Default_Optimization.png)
 
+### 2.2 Compiled Optimized BB Code
+
+After optimaztion, the while loop code size is 0x214 - 0x20C = 8 bytes.
+
 ![BB_Speed_Optimized](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/11_BB_Speed_Optimized.png)
 
+## 3. Blink Program
+
+The delay mechanism is implmented by using Data Watchpoint and Trace Unit functions.
+
+  * dwt_enable_cycle_counter() does the required initialization
+  * dwt_read_cycle_counter() returns a value of the consumed CPU cycles
+
+In this simplified implementation of microsecond delay (delay_us), a rough assumption is made that the STM32F103 nominal speed of 72 MHz is used.  In coming tutorial steps for GD32F103, it will be shown how other clock speeds are used and how the delay_us works properly.
+
 ![Blink](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/12_Blink.png)
+
+
 
 ![Speed Measurement](https://github.com/OliviliK/STM32F103/blob/master/BLOB/Images/GPIO/13_SpeedMeasurement.png)
 
